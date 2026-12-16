@@ -1,0 +1,16 @@
+{
+  "cas": [
+    {
+      "type": "jpeg",
+      "nombre": 3
+    },
+    {
+      "type": "png",
+      "nombre": 1
+    },
+    {
+      "type": "pdf",
+      "nombre": 1
+    }
+  ]
+}
